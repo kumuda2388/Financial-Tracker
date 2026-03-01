@@ -1,0 +1,65 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Build folders
+dist/
+build/
+
+# Coverage folder
+coverage/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# MySQL dumps
+*.sql
+
+# Temporary files
+*.tmp
+*.temp
+
+# Firebase local files (if any)
+.firebase/
+firebase-debug.log
+
+# Session files
+sessions/
+
+# Ignore backend node_modules separately
+backend/node_modules/
+
+# Ignore frontend node_modules separately
+frontend/node_modules/
+
+# Ignore text readme (if not needed)
+readme.txt

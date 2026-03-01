@@ -1,0 +1,243 @@
+/* Basic reset for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set the font and background color for the entire app */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #2d2d2d; /* Dark grey background */
+    color: #f1f1f1; /* Light text color for contrast */
+    height: 100vh;
+    display: flex;
+    /*justify-content: center;
+    align-items: center;*/
+    flex-direction: column;
+    padding: 20px; /* Add some padding to avoid edge-to-edge */
+}
+
+/* Center the main content of the app */
+.container {
+    width: 100%;
+    max-width: 2000px; /* Increase width for better space */
+    padding: 5px; /* Increased padding for better space around form */
+    background-color: #1e1e1e; /* Slightly darker background for the container */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Add responsiveness to the form */
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center align form inputs */
+}
+
+/* Form section label */
+label {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #f1f1f1;
+}
+
+/* Input fields */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #333333;
+    border: 1px solid #444444;
+    color: #f1f1f1;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Error messages */
+.error {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px; /* Add some space between input field and error */
+}
+
+/* Button styles */
+button {
+    background-color: #16a085; /* Teal color */
+    color: #f1f1f1;
+    padding: 12px 20px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1abc9c; /* Lighter teal color on hover */
+}
+
+/* Centered message */
+p {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Add a link-like effect to buttons used for toggling forms */
+button[type="button"] {
+    background: none;
+    color: #1abc9c; /* Teal color */
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+button[type="button"]:hover {
+    color: #16a085;
+}
+
+/* Add space after the header */
+h2 {
+    margin-bottom: 20px; /* Adding space after the header */
+}
+
+h1 {
+    margin-bottom: 20px; /* Adding space after the header */
+}
+
+/* Add space around the message */
+.message {
+    margin-bottom: 15px;
+    color: #2ecc71; /* Green color for success message */
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px; /* Add space between form and table */
+}
+
+th, td {
+    padding: 15px; /* Increase padding for better spacing */
+    text-align: left;
+    border: 1px solid #444444;
+    font-size: 14px; /* Slightly larger text for readability */
+}
+
+th {
+    background-color: #444444;
+    color: #f1f1f1;
+    font-weight: bold;
+}
+
+td {
+    background-color: #333333;
+}
+
+/* Highlight row when editing */
+.editing-row {
+    background-color: #e7f3ff; /* Light blue background when editing */
+    transition: background-color 0.3s ease;
+}
+
+/* Adjust the Action buttons for better spacing */
+td button {
+    margin: 5px 10px; /* Add spacing between buttons */
+}
+
+/* Make the layout responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 90%; /* Make sure the container takes up most of the screen width on small screens */
+        padding: 15px;
+    }
+
+    input, select, button {
+        width: 100%; /* Ensure inputs and buttons take full width on smaller screens */
+    }
+
+    table {
+        width: 100%; /* Ensure the table takes full width on small screens */
+    }
+
+    th, td {
+        padding: 12px; /* Smaller padding for better responsiveness */
+    }
+}
+
+/* to move it to right most corner*/
+.back-to-dashboard {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: #16a085; /* Green background */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .logout-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: #16a085; /* Red background */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    /* Add these for vertical centering */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh; /* Full height of the viewport */
+  }
+  
+  form {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .form-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 10px;
+    width: 100%;
+  }
+  
+  .form-group label {
+    width: 50%;
+    font-weight: bold;
+    text-align: left;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    flex: 1;
+    width: 50%;
+  padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
